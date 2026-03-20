@@ -1,0 +1,29 @@
+MASTER SERVICES AND NON-DISCLOSURE AGREEMENT
+
+This Master Services and Non-Disclosure Agreement (the "Agreement") is made effective as of the 1st day of November, 2026 (the "Effective Date").
+
+BETWEEN:
+FinTech Solutions LLC, a limited liability company organized under the laws of the State of Delaware, having its principal place of business at 400 Wall Street, New York, NY 10005 (the "Lender" or "Disclosing Party").
+
+AND:
+Quantum Data Processing Inc., a corporation incorporated in the State of California, with offices at 99 Silicon Valley Road, Palo Alto, CA 94301 (the "Obligor" or "Receiving Party").
+
+1. PURPOSE AND LOAN AMOUNT
+The Lender agrees to provide a revolving credit facility to the Obligor in the aggregate principal amount of Ten Million Dollars ($10,000,000). The Obligor shall use the funds strictly for enterprise software development.
+
+2. INTEREST RATE AND MATURITY
+The outstanding principal balance shall bear interest at 7.25% per annum. All outstanding principal and accrued interest shall be due and payable in full on the maturity date of December 31, 2035.
+
+3. CONFIDENTIALITY 
+The Receiving Party agrees to maintain the strict confidentiality of all proprietary information disclosed by the Disclosing Party. The confidentiality term shall survive for a period of five (5) years following the termination of this Agreement.
+
+4. TERMINATION
+This Agreement may be terminated by either party upon written notice if the other party commits a material breach. Specifically, bankruptcy or insolvency of the Obligor causes immediate termination of the credit facility. 
+
+5. NOTICE PERIOD
+Any party wishing to terminate this Agreement for convenience must provide a written notice period of ninety (90) days to the other party.
+
+6. GOVERNING LAW AND JURISDICTION
+This Agreement and any disputes arising out of it shall be governed by the governing law of the State of New York. The parties consent to the exclusive jurisdiction of the federal and state courts located in Manhattan, New York for any litigation.
+
+IN WITNESS WHEREOF, the parties hereto have executed this Agreement on the Effective Date.

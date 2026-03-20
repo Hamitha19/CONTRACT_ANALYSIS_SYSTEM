@@ -1,0 +1,23 @@
+COMMERCIAL LOAN AGREEMENT
+
+This Commercial Loan Agreement (the "Agreement") is dated this 15th day of August, 2026.
+
+BETWEEN:
+Global Tech Innovations Inc., a corporation organized and existing under the laws of the State of Delaware, with its principal office located at 1200 Innovation Drive, San Jose, CA 95110 (the "Obligor").
+
+AND:
+Bank of America, N.A., a national banking association with a branch office located at 100 North Tryon Street, Charlotte, NC 28255 (the "Lender").
+
+1. LOAN AMOUNT AND PURPOSE
+The Lender agrees to advance to the Obligor a principal sum of Five Million United States Dollars ($5,000,000) (the "Loan"). The Obligor shall use the Loan proceeds solely for the purpose of expanding its data center infrastructure.
+
+2. INTEREST
+The outstanding principal balance of the Loan shall bear interest at a fixed rate of 6.25% per annum. Interest shall be calculated on the basis of a 360-day year and charged for the actual number of days elapsed.
+
+3. REPAYMENT AND MATURITY
+The Obligor promises to repay the principal amount and any accrued interest in full on or before the maturity date, which is December 15, 2032. Monthly payments of interest only shall be due on the 1st day of each month, commencing September 1, 2026.
+
+4. GOVERNING LAW
+This Agreement shall be construed in accordance with and governed by the laws of the State of New York, without regard to its conflicts of law principles.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement on the date first above written.
